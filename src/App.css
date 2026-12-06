@@ -920,6 +920,43 @@ svg {
   max-width: 100%;
 }
 
+/* Final responsive overrides */
+html,
+body,
+#root {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+.navbar,
+.home-hero,
+.home-main,
+.trust-section,
+.details-page,
+.footer {
+  width: 100%;
+  max-width: 100%;
+}
+
+.event-card,
+.ticket-panel,
+.checkout-modal,
+.seat-selector {
+  min-width: 0;
+}
+
+.seat-section {
+  width: 100%;
+  overflow-x: auto;
+  padding-bottom: 4px;
+}
+
+.seat-row {
+  min-width: max-content;
+  padding-inline: 4px;
+}
+
 @media (max-width: 1180px) {
   .navbar {
     padding-inline: 4%;
@@ -1130,7 +1167,7 @@ svg {
   }
 
   .seat {
-    width: 22px;
+    width: 20px;
   }
 }
 
