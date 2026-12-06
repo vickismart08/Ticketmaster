@@ -1,0 +1,166 @@
+
+.seat-selector {
+  background: #fff;
+  color: #17212f;
+  padding: 24px;
+  border-radius: 14px;
+  border: 1px solid #e2e8f0;
+}
+
+.seat-header h2 {
+  margin: 0 0 6px;
+  font-size: 24px;
+}
+
+.seat-header p {
+  color: #64748b;
+  margin-bottom: 22px;
+}
+
+.seat-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-bottom: 25px;
+  font-size: 13px;
+}
+
+.seat-legend span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.seat-legend i {
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+}
+
+.available { background: #16a34a; }
+.selected { background: #2563eb; }
+.unavailable { background: #cbd5e1; }
+
+.stage {
+  background: #172d4f;
+  color: white;
+  text-align: center;
+  padding: 16px;
+  border-radius: 50% 50% 8px 8px;
+  margin: 0 auto 35px;
+  max-width: 450px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.seat-section {
+  margin-bottom: 30px;
+}
+
+.seat-section h3 {
+  text-align: center;
+  margin-bottom: 14px;
+  color: #17212f;
+  font-size: 15px;
+}
+
+.seat-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  margin-bottom: 9px;
+}
+
+.row-label {
+  width: 15px;
+  text-align: center;
+  color: #64748b;
+  font-size: 12px;
+}
+
+.seat {
+  width: 29px;
+  height: 29px;
+  border: none;
+  border-radius: 6px 6px 3px 3px;
+  color: white;
+  font-size: 11px;
+  cursor: pointer;
+  transition: 0.15s ease;
+}
+
+.seat.available {
+  background: #16a34a;
+}
+
+.seat.available:hover {
+  background: #15803d;
+  transform: scale(1.12);
+}
+
+.seat.selected {
+  background: #2563eb;
+}
+
+.seat.unavailable {
+  background: #cbd5e1;
+  cursor: not-allowed;
+}
+
+.seat-summary {
+  border-top: 1px solid #e2e8f0;
+  padding-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.seat-summary p {
+  color: #64748b;
+  font-size: 13px;
+  margin-top: 5px;
+}
+
+.seat-total {
+  text-align: right;
+}
+
+.seat-total strong {
+  display: block;
+  font-size: 22px;
+  margin-top: 5px;
+}
+
+.continue-booking {
+  width: 100%;
+  margin-top: 20px;
+  padding: 15px;
+  border: none;
+  border-radius: 7px;
+  background: #026cdf;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.continue-booking:disabled {
+  background: #94a3b8;
+  cursor: not-allowed;
+}
+
+@media (max-width: 500px) {
+  .seat-selector {
+    padding: 15px 8px;
+  }
+
+  .seat-row {
+    gap: 4px;
+  }
+
+  .seat {
+    width: 24px;
+    height: 26px;
+    font-size: 9px;
+  }
+}
