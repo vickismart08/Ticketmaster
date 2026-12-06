@@ -1341,3 +1341,506 @@ input::placeholder {
 button:disabled {
   color: #858585;
 }
+
+/* ========================================
+   GLOBAL RESPONSIVE FIXES
+======================================== */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  width: 100%;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+body {
+  width: 100%;
+  margin: 0;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.home-main,
+.details-page,
+.trust-section,
+.navbar,
+.footer {
+  width: 100%;
+}
+
+.home-main,
+.details-page {
+  padding-left: clamp(16px, 5vw, 70px);
+  padding-right: clamp(16px, 5vw, 70px);
+}
+
+/* ========================================
+   NAVBAR
+======================================== */
+
+.navbar {
+  min-height: 76px;
+  padding: 14px clamp(16px, 5vw, 70px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.mobile-menu {
+  display: none;
+}
+
+/* ========================================
+   HOMEPAGE HERO
+======================================== */
+
+.home-hero {
+  width: 100%;
+  min-height: clamp(420px, 55vw, 620px);
+  display: flex;
+  align-items: center;
+  padding: 70px clamp(16px, 8vw, 110px);
+}
+
+.hero-content {
+  width: 100%;
+  max-width: 850px;
+}
+
+.hero-content h1 {
+  font-size: clamp(38px, 6vw, 72px);
+  line-height: 1.08;
+  overflow-wrap: break-word;
+}
+
+.hero-content p {
+  max-width: 580px;
+  font-size: clamp(15px, 1.5vw, 18px);
+}
+
+.hero-search {
+  width: 100%;
+  max-width: 650px;
+}
+
+/* ========================================
+   EVENT GRID
+======================================== */
+
+.event-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.event-card {
+  min-width: 0;
+  width: 100%;
+}
+
+.event-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.event-card-content {
+  min-width: 0;
+}
+
+.event-card-content h3 {
+  overflow-wrap: break-word;
+}
+
+/* ========================================
+   EVENT DETAILS
+======================================== */
+
+.details-page {
+  max-width: 1500px;
+  margin: 0 auto;
+}
+
+.event-banner {
+  width: 100%;
+  min-height: clamp(280px, 35vw, 450px);
+  position: relative;
+}
+
+.banner-content {
+  max-width: 850px;
+  width: 90%;
+}
+
+.banner-content h1 {
+  font-size: clamp(30px, 5vw, 58px);
+  overflow-wrap: break-word;
+}
+
+.details-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(320px, 420px);
+  align-items: start;
+  gap: clamp(25px, 4vw, 55px);
+}
+
+.event-information,
+.ticket-panel {
+  min-width: 0;
+  width: 100%;
+}
+
+.ticket-panel {
+  position: sticky;
+  top: 20px;
+}
+
+.event-facts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.fact-card {
+  min-width: 0;
+}
+
+.fact-card strong {
+  overflow-wrap: anywhere;
+}
+
+/* ========================================
+   SEAT SELECTOR
+======================================== */
+
+.seat-selector {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.seat-row {
+  min-width: max-content;
+  justify-content: center;
+}
+
+.seat {
+  flex-shrink: 0;
+}
+
+/* ========================================
+   CHECKOUT MODAL
+======================================== */
+
+.checkout-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow-y: auto;
+}
+
+.checkout-modal {
+  width: 100%;
+  max-width: 520px;
+  max-height: calc(100dvh - 40px);
+  overflow-y: auto;
+  margin: auto;
+}
+
+.checkout-modal input {
+  width: 100%;
+  max-width: 100%;
+}
+
+/* ========================================
+   TRUST SECTION AND FOOTER
+======================================== */
+
+.trust-section {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+  padding: 50px clamp(16px, 5vw, 70px);
+}
+
+.trust-section > div {
+  min-width: 0;
+}
+
+.footer {
+  padding: 30px clamp(16px, 5vw, 70px);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+/* ========================================
+   TABLET: 768px - 1024px
+======================================== */
+
+@media (max-width: 1024px) {
+
+  .event-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .details-layout {
+    grid-template-columns: minmax(0, 1fr) 340px;
+    gap: 22px;
+  }
+
+  .trust-section {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .nav-links {
+    gap: 18px;
+  }
+}
+
+/* ========================================
+   MOBILE: UP TO 767px
+======================================== */
+
+@media (max-width: 767px) {
+
+  .navbar {
+    min-height: 65px;
+    padding: 12px 16px;
+    position: relative;
+  }
+
+  .brand {
+    font-size: 23px;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    padding: 20px;
+    background: #fff;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .nav-actions {
+    gap: 8px;
+  }
+
+  .login-button,
+  .account-button {
+    display: none;
+  }
+
+  .mobile-menu {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+  }
+
+  .home-hero {
+    min-height: 460px;
+    padding: 65px 20px;
+  }
+
+  .hero-content h1 {
+    font-size: clamp(36px, 10vw, 52px);
+  }
+
+  .hero-search {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 10px;
+  }
+
+  .hero-search input {
+    min-width: 0;
+    flex: 1;
+  }
+
+  .hero-search button {
+    width: 100%;
+  }
+
+  .home-main,
+  .details-page {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .event-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .event-card-image {
+    height: 220px;
+  }
+
+  .section-title {
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .details-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .event-information,
+  .ticket-panel {
+    width: 100%;
+  }
+
+  .ticket-panel {
+    position: static;
+  }
+
+  .event-banner {
+    min-height: 330px;
+  }
+
+  .banner-content {
+    left: 20px;
+    right: 20px;
+    bottom: 25px;
+    width: auto;
+  }
+
+  .banner-content h1 {
+    font-size: clamp(30px, 9vw, 42px);
+  }
+
+  .breadcrumb {
+    flex-wrap: wrap;
+    font-size: 12px;
+  }
+
+  .event-facts {
+    grid-template-columns: 1fr;
+  }
+
+  .venue-placeholder {
+    flex-wrap: wrap;
+  }
+
+  .trust-section {
+    grid-template-columns: 1fr;
+    padding: 35px 20px;
+  }
+
+  .checkout-overlay {
+    padding: 12px;
+    align-items: center;
+  }
+
+  .checkout-modal {
+    padding: 22px 18px;
+    max-height: calc(100dvh - 24px);
+  }
+
+  .checkout-event {
+    gap: 12px;
+  }
+
+  .checkout-event img {
+    width: 85px;
+    height: 85px;
+    object-fit: cover;
+  }
+
+  .footer {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 25px 20px;
+  }
+}
+
+/* ========================================
+   SMALL MOBILE: UP TO 380px
+======================================== */
+
+@media (max-width: 380px) {
+
+  .brand {
+    font-size: 20px;
+  }
+
+  .home-hero {
+    padding: 50px 16px;
+  }
+
+  .hero-content h1 {
+    font-size: 35px;
+  }
+
+  .event-card-image {
+    height: 185px;
+  }
+
+  .seat-selector {
+    padding: 12px 6px;
+  }
+
+  .seat-row {
+    gap: 3px;
+  }
+
+  .seat {
+    width: 21px;
+    height: 24px;
+    font-size: 9px;
+  }
+
+  .seat-summary {
+    flex-direction: column;
+  }
+
+  .seat-total {
+    text-align: left;
+  }
+}
